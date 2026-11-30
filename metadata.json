@@ -1,0 +1,6 @@
+{
+  "name": "PitchPulse Manager 2026",
+  "description": "Jogo completo de gerenciamento de clubes e partidas interativas de futebol no estilo World Soccer Champs, com ligas do Brasil, Europa, América do Sul e México na temporada 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
